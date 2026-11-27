@@ -4,7 +4,7 @@ description: "Corporate Finance Institute credentials earned by David Vossebürg
 date: 2026-11-26
 ---
 
-24 Corporate Finance Institute credentials in total. The FMVA® (Financial Modeling & Valuation Analyst) is pinned at the top as the flagship; the four below it are the newest additions and cover spot FX, the trade lifecycle, equity markets and fixed income. The remaining 19 are the FMVA track's sub-certificates — financial modeling, valuation, Excel and PowerPoint — collapsed below.
+All credentials here are sub-certificates for the FMVA® (Financial Modeling & Valuation Analyst) programme. They cover financial modeling, valuation, Excel, and PowerPoint. The five shown above are the ones most relevant to financial and corporate work. The remaining 19 are intermediate steps toward the FMVA.
 
 <style>
 .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; align-items: start; }
