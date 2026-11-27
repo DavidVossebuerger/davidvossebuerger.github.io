@@ -1,13 +1,14 @@
 ---
 title: "CFI Certificates"
 description: "Corporate Finance Institute credentials earned by David Vossebürger."
-date: 2026-09-05
+date: 2026-11-26
 ---
 
-All credentials here are sub-certificates for the FMVA® (Financial Modeling & Valuation Analyst) programme. They cover financial modeling, valuation, Excel, and PowerPoint. The five shown above are the ones most relevant to financial and corporate work. The remaining 15 are intermediate steps toward the FMVA.
+24 Corporate Finance Institute credentials in total. The FMVA® (Financial Modeling & Valuation Analyst) is pinned at the top as the flagship; the four below it are the newest additions and cover spot FX, the trade lifecycle, equity markets and fixed income. The remaining 19 are the FMVA track's sub-certificates — financial modeling, valuation, Excel and PowerPoint — collapsed below.
 
 <style>
 .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; align-items: start; }
+.cert-grid.compact { margin-top: 0; }
 .cert-card { border: 1px solid rgba(127,127,127,0.22); border-radius: 4px; overflow: hidden; }
 .cert-card a.cert-link { display: flex; color: inherit; text-decoration: none; outline: none; flex-direction: column; }
 .cert-card a.cert-link:focus-visible { outline: 2px solid rgba(127,127,127,0.5); outline-offset: 2px; }
@@ -15,6 +16,9 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 .cert-card .cert-body { padding: 0.7rem 0.9rem 0.85rem; font-size: 0.92rem; line-height: 1.4; }
 .cert-card .cert-title { font-size: 0.95rem; margin: 0 0 0.25rem; line-height: 1.3; }
 .cert-card .cert-meta { font-size: 0.78rem; margin: 0 0 0.45rem; opacity: 0.7; }
+.cert-label { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; opacity: 0.55; margin: 1.7rem 0 0.6rem; }
+.cert-pinned { display: grid; grid-template-columns: minmax(0, 320px); margin: 0; }
+.cert-pinned .cert-card { border-color: rgba(127,127,127,0.5); }
 .cert-details { margin: 1.4rem 0 0; border-top: 1px solid rgba(127,127,127,0.18); padding-top: 1rem; }
 .cert-details summary { cursor: pointer; font-size: 0.92rem; font-weight: 500; list-style: none; display: inline-block; padding: 0.45rem 1rem; border: 1px solid rgba(127,127,127,0.3); border-radius: 4px; opacity: 0.9; }
 .cert-details summary::-webkit-details-marker { display: none; }
@@ -24,7 +28,8 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 .cert-details[open] summary { margin-bottom: 0.8rem; }
 </style>
 
-<div class="cert-grid">
+<p class="cert-label">Flagship credential</p>
+<div class="cert-pinned">
 
 <div class="cert-card">
 <a class="cert-link" href="https://www.credential.net/e1009429-9146-4bd8-9cc3-5cbead2cc1eb" target="_blank" rel="noopener">
@@ -35,39 +40,45 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 </div>
 </a>
 </div>
+
+</div>
+
+<p class="cert-label">Most recent</p>
+<div class="cert-grid compact">
+
 <div class="cert-card">
-<a class="cert-link" href="https://www.credential.net/985d7a2e-2e34-4e50-82f6-12faad39f6fc" target="_blank" rel="noopener">
-<img class="cert-thumb" src="/certificates/cfi/financial-modeling-guidelines.png" alt="Financial Modeling Guidelines certificate">
+<a class="cert-link" href="https://www.credential.net/47a69972-8146-4baf-a07b-0348fb04cb87" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/spot-foreign-exchange.png" alt="Spot Foreign Exchange certificate">
 <div class="cert-body">
-<p class="cert-title">Financial Modeling Guidelines</p>
-<p class="cert-meta">Corporate Finance Institute · 2026-05-08</p>
+<p class="cert-title">Spot Foreign Exchange</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-11-26</p>
 </div>
 </a>
 </div>
 <div class="cert-card">
-<a class="cert-link" href="https://www.credential.net/6b6dc18e-c45d-475c-9305-e085b178c229" target="_blank" rel="noopener">
-<img class="cert-thumb" src="/certificates/cfi/3-statement-modeling.png" alt="3-Statement Modeling certificate">
+<a class="cert-link" href="https://www.credential.net/7d557909-2314-41dc-b6c4-5adec37aa74c" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/lifecycle-of-a-trade.png" alt="Lifecycle of a Trade certificate">
 <div class="cert-body">
-<p class="cert-title">3-Statement Modeling</p>
-<p class="cert-meta">Corporate Finance Institute · 2026-05-17</p>
+<p class="cert-title">Lifecycle of a Trade</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-11-22</p>
 </div>
 </a>
 </div>
 <div class="cert-card">
-<a class="cert-link" href="https://www.credential.net/aa2b7168-af68-4fd5-9ef2-e1e453541669" target="_blank" rel="noopener">
-<img class="cert-thumb" src="/certificates/cfi/dcf-valuation-modeling.png" alt="DCF Valuation Modeling certificate">
+<a class="cert-link" href="https://www.credential.net/6a501024-9704-4d99-8ad5-3c1dc4a2f54e" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/equity-markets-fundamentals.png" alt="Equity Markets Fundamentals certificate">
 <div class="cert-body">
-<p class="cert-title">DCF Valuation Modeling</p>
-<p class="cert-meta">Corporate Finance Institute · 2026-07-04</p>
+<p class="cert-title">Equity Markets Fundamentals</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-11-17</p>
 </div>
 </a>
 </div>
 <div class="cert-card">
-<a class="cert-link" href="https://www.credential.net/9d36491d-951a-4053-8e20-12739970bf8d" target="_blank" rel="noopener">
-<img class="cert-thumb" src="/certificates/cfi/auditing-and-balancing-a-3-statement-model.png" alt="Auditing and Balancing a 3-Statement Model certificate">
+<a class="cert-link" href="https://www.credential.net/34614cd7-3451-48d3-a1cf-35888889ded6" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/fixed-income-fundamentals.png" alt="Fixed Income Fundamentals certificate">
 <div class="cert-body">
-<p class="cert-title">Auditing and Balancing a 3-Statement Model</p>
-<p class="cert-meta">Corporate Finance Institute · 2026-06-07</p>
+<p class="cert-title">Fixed Income Fundamentals</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-11-12</p>
 </div>
 </a>
 </div>
@@ -75,24 +86,24 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 </div>
 
 <details class="cert-details">
-<summary>View all 15 remaining credentials</summary>
+<summary>View all 19 remaining credentials</summary>
 <div class="cert-grid">
 
-<div class="cert-card">
-<a class="cert-link" href="https://www.credential.net/52e3d36b-ca51-45e4-8403-482d03877ee3" target="_blank" rel="noopener">
-<img class="cert-thumb" src="/certificates/cfi/introduction-to-bank-valuation.png" alt="Introduction to Bank Valuation certificate">
-<div class="cert-body">
-<p class="cert-title">Introduction to Bank Valuation</p>
-<p class="cert-meta">Corporate Finance Institute · 2026-09-01</p>
-</div>
-</a>
-</div>
 <div class="cert-card">
 <a class="cert-link" href="https://www.credential.net/61e8c579-539b-410d-b5df-cc9b294dffa5" target="_blank" rel="noopener">
 <img class="cert-thumb" src="/certificates/cfi/sell-side-equity-research.png" alt="Sell-Side Equity Research certificate">
 <div class="cert-body">
 <p class="cert-title">Sell-Side Equity Research</p>
 <p class="cert-meta">Corporate Finance Institute · 2026-09-03</p>
+</div>
+</a>
+</div>
+<div class="cert-card">
+<a class="cert-link" href="https://www.credential.net/52e3d36b-ca51-45e4-8403-482d03877ee3" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/introduction-to-bank-valuation.png" alt="Introduction to Bank Valuation certificate">
+<div class="cert-body">
+<p class="cert-title">Introduction to Bank Valuation</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-09-01</p>
 </div>
 </a>
 </div>
@@ -169,6 +180,15 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 </a>
 </div>
 <div class="cert-card">
+<a class="cert-link" href="https://www.credential.net/aa2b7168-af68-4fd5-9ef2-e1e453541669" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/dcf-valuation-modeling.png" alt="DCF Valuation Modeling certificate">
+<div class="cert-body">
+<p class="cert-title">DCF Valuation Modeling</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-07-04</p>
+</div>
+</a>
+</div>
+<div class="cert-card">
 <a class="cert-link" href="https://www.credential.net/ea9b60e4-0a80-4cbe-b9b2-06ee447655e7" target="_blank" rel="noopener">
 <img class="cert-thumb" src="/certificates/cfi/introduction-to-business-valuation.png" alt="Introduction to Business Valuation certificate">
 <div class="cert-body">
@@ -187,11 +207,38 @@ All credentials here are sub-certificates for the FMVA® (Financial Modeling & V
 </a>
 </div>
 <div class="cert-card">
+<a class="cert-link" href="https://www.credential.net/9d36491d-951a-4053-8e20-12739970bf8d" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/auditing-and-balancing-a-3-statement-model.png" alt="Auditing and Balancing a 3-Statement Model certificate">
+<div class="cert-body">
+<p class="cert-title">Auditing and Balancing a 3-Statement Model</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-06-07</p>
+</div>
+</a>
+</div>
+<div class="cert-card">
+<a class="cert-link" href="https://www.credential.net/6b6dc18e-c45d-475c-9305-e085b178c229" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/3-statement-modeling.png" alt="3-Statement Modeling certificate">
+<div class="cert-body">
+<p class="cert-title">3-Statement Modeling</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-05-17</p>
+</div>
+</a>
+</div>
+<div class="cert-card">
 <a class="cert-link" href="https://www.credential.net/b889b9aa-9393-455f-bbef-e40002394a66" target="_blank" rel="noopener">
 <img class="cert-thumb" src="/certificates/cfi/introduction-to-3-statement-modeling.png" alt="Introduction to 3-Statement Modeling certificate">
 <div class="cert-body">
 <p class="cert-title">Introduction to 3-Statement Modeling</p>
 <p class="cert-meta">Corporate Finance Institute · 2026-05-12</p>
+</div>
+</a>
+</div>
+<div class="cert-card">
+<a class="cert-link" href="https://www.credential.net/985d7a2e-2e34-4e50-82f6-12faad39f6fc" target="_blank" rel="noopener">
+<img class="cert-thumb" src="/certificates/cfi/financial-modeling-guidelines.png" alt="Financial Modeling Guidelines certificate">
+<div class="cert-body">
+<p class="cert-title">Financial Modeling Guidelines</p>
+<p class="cert-meta">Corporate Finance Institute · 2026-05-08</p>
 </div>
 </a>
 </div>
